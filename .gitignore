@@ -1,0 +1,26 @@
+# Secrets, runtime configuration & OAuth caches
+.env
+.env.*
+!.env.example
+.cache
+.cache/
+config.json
+omnitool_config_backup.json
+
+# Personal biometric model (created locally on Face ID enrollment)
+face_id_model.yml
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+venv*/
+env/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

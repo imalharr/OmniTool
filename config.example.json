@@ -1,0 +1,56 @@
+{
+    "media": {
+        "download_dir": "",
+        "audio_format": "mp3",
+        "audio_quality": "192",
+        "concurrency": 3,
+        "retry_attempts": 3
+    },
+    "spotify": {
+        "client_id": "",
+        "client_secret": "",
+        "redirect_uri": "http://127.0.0.1:8888/callback",
+        "sp_dc": "",
+        "genius_token": ""
+    },
+    "guardian": {
+        "camera_index": 0,
+        "gestures_enabled": true,
+        "face_presence_lock": true,
+        "face_id_enabled": true,
+        "face_timeout_sec": 10.0,
+        "face_match_threshold": 70.0,
+        "face_lock_enabled": false,
+        "panic_url": "https://classroom.google.com",
+        "bypass_key": "esc",
+        "cooldown_seconds": 1.2,
+        "air_mouse_enabled": false,
+        "air_mouse_smoothing": 0.65,
+        "air_mouse_speed": 1.25
+    },
+    "lyrics": {
+        "esp32_ip": "",
+        "esp32_dir": "",
+        "esp32_python": "",
+        "lyric_offset": 0.3,
+        "stream_to_esp32": false,
+        "show_desktop_hud": true
+    },
+    "ai": {
+        "comfy_server_address": "127.0.0.1:8188",
+        "comfy_dir": "",
+        "comfy_python": "",
+        "default_checkpoint": "",
+        "denoise_strength": 0.75,
+        "inference_steps": 15,
+        "pos_prompt": "high quality photo, detailed, masterpiece, 8k",
+        "neg_prompt": "blurry, distorted, low quality, artifacts, watermark"
+    },
+    "appearance": {
+        "accent": "#d4ff00",
+        "font_scale": 13
+    },
+    "app": {
+        "minimize_to_tray": true
+    }
+}
